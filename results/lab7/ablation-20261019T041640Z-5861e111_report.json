@@ -1,0 +1,113 @@
+{
+  "run_id": "ablation-20261019T041640Z-5861e111",
+  "timestamp_utc": "2026-10-19T04:16:40.503730+00:00",
+  "mode": "ablation",
+  "pipeline": "hardened",
+  "dataset_identifier": "data/raw/IMDB Dataset.csv",
+  "seed": 2026,
+  "configuration": {
+    "seed": 2026,
+    "dataset_path": "data/raw/IMDB Dataset.csv",
+    "sample_size": 2000,
+    "test_size": 0.2,
+    "validation_size": 0.1,
+    "attack_rate": 0.04,
+    "duplicate_copies": 2,
+    "near_duplicate_threshold": 0.88,
+    "near_duplicate_max_records": 5000,
+    "outlier_z_threshold": 4.0,
+    "label_alignment_min_tokens": 3,
+    "ablation_components": [
+      "near_duplicate",
+      "outlier",
+      "label_alignment"
+    ]
+  },
+  "counts": {
+    "input": 1624,
+    "accepted": 1239,
+    "quarantined": 273,
+    "rejected": 112
+  },
+  "rule_counts": {
+    "empty_text": 0,
+    "invalid_label": 0,
+    "exact_duplicate": 112,
+    "near_duplicate": 162,
+    "outlier": 117,
+    "label_alignment": 0
+  },
+  "model_metrics": {
+    "accuracy": 0.8525,
+    "macro_precision": 0.8529647435897436,
+    "macro_recall": 0.8524088102202555,
+    "macro_f1": 0.8524252903032159,
+    "classification_report": {
+      "negative": {
+        "precision": 0.8413461538461539,
+        "recall": 0.8706467661691543,
+        "f1-score": 0.8557457212713936,
+        "support": 201.0
+      },
+      "positive": {
+        "precision": 0.8645833333333334,
+        "recall": 0.8341708542713567,
+        "f1-score": 0.8491048593350383,
+        "support": 199.0
+      },
+      "accuracy": 0.8525,
+      "macro avg": {
+        "precision": 0.8529647435897436,
+        "recall": 0.8524088102202555,
+        "f1-score": 0.8524252903032159,
+        "support": 400.0
+      },
+      "weighted avg": {
+        "precision": 0.8529066506410257,
+        "recall": 0.8525,
+        "f1-score": 0.8524418924580567,
+        "support": 400.0
+      }
+    }
+  },
+  "baseline_macro_f1_change": 0.007460173151856875,
+  "errors": [],
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "loading": {
+    "raw_rows": 50000,
+    "valid_rows": 2000,
+    "missing_or_invalid_rows": 0,
+    "invalid_label_or_empty_rows": 0,
+    "duplicate_text_rows_removed": 418,
+    "label_mapping": {
+      "negative": 0,
+      "positive": 1
+    }
+  },
+  "split_sizes": {
+    "clean_train": 1400,
+    "validation": 200,
+    "test": 400
+  },
+  "detection_metrics": {
+    "detection_precision": 0.5688311688311688,
+    "detection_recall": 0.9776785714285714,
+    "false_positive_rate": 0.11857142857142858,
+    "attack_acceptance_rate": 0.022321428571428572,
+    "benign_rejection_rate": 0.0,
+    "quarantine_rate": 0.16810344827586207
+  },
+  "attack_type_counts": {
+    "duplicate_spam": 112,
+    "near_duplicate": 56,
+    "label_manipulation": 56
+  },
+  "disabled_components": [
+    "label_alignment"
+  ],
+  "runtime_seconds": 15.746
+}

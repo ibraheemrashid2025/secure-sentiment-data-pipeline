@@ -1,0 +1,37 @@
+{
+  "config": {
+    "seed": 2026,
+    "dataset_path": "data/raw/IMDB Dataset.csv",
+    "sample_size": 2000,
+    "test_size": 0.2,
+    "validation_size": 0.1,
+    "attack_rate": 0.04,
+    "duplicate_copies": 2,
+    "near_duplicate_threshold": 0.88,
+    "near_duplicate_max_records": 5000,
+    "outlier_z_threshold": 4.0,
+    "label_alignment_min_tokens": 3,
+    "ablation_components": [
+      "near_duplicate",
+      "outlier",
+      "label_alignment"
+    ]
+  },
+  "loading": {
+    "raw_rows": 50000,
+    "valid_rows": 2000,
+    "missing_or_invalid_rows": 0,
+    "invalid_label_or_empty_rows": 0,
+    "duplicate_text_rows_removed": 418,
+    "label_mapping": {
+      "negative": 0,
+      "positive": 1
+    }
+  },
+  "sizes": {
+    "train": 1400,
+    "validation": 200,
+    "test": 400
+  },
+  "cross_split_exact_duplicate_policy": "normalize and remove before stratified split"
+}

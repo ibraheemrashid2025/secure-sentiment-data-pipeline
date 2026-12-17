@@ -1,0 +1,96 @@
+{
+  "run_id": "benign-20261019T041506Z-8efb7ee0",
+  "timestamp_utc": "2026-10-19T04:15:06.600294+00:00",
+  "mode": "benign",
+  "pipeline": "naive",
+  "dataset_identifier": "data/raw/IMDB Dataset.csv",
+  "seed": 2026,
+  "configuration": {
+    "seed": 2026,
+    "dataset_path": "data/raw/IMDB Dataset.csv",
+    "sample_size": 2000,
+    "test_size": 0.2,
+    "validation_size": 0.1,
+    "attack_rate": 0.04,
+    "duplicate_copies": 2,
+    "near_duplicate_threshold": 0.88,
+    "near_duplicate_max_records": 5000,
+    "outlier_z_threshold": 4.0,
+    "label_alignment_min_tokens": 3,
+    "ablation_components": [
+      "near_duplicate",
+      "outlier",
+      "label_alignment"
+    ]
+  },
+  "counts": {
+    "input": 1400,
+    "accepted": 1400,
+    "quarantined": 0,
+    "rejected": 0
+  },
+  "rule_counts": {
+    "empty_text": 0,
+    "invalid_label": 0,
+    "exact_duplicate": 0,
+    "near_duplicate": 0,
+    "outlier": 0,
+    "label_alignment": 0
+  },
+  "model_metrics": {
+    "accuracy": 0.845,
+    "macro_precision": 0.8451532207629768,
+    "macro_recall": 0.8449461236530913,
+    "macro_f1": 0.844965117151359,
+    "classification_report": {
+      "negative": {
+        "precision": 0.8390243902439024,
+        "recall": 0.8557213930348259,
+        "f1-score": 0.8472906403940886,
+        "support": 201.0
+      },
+      "positive": {
+        "precision": 0.8512820512820513,
+        "recall": 0.8341708542713567,
+        "f1-score": 0.8426395939086294,
+        "support": 199.0
+      },
+      "accuracy": 0.845,
+      "macro avg": {
+        "precision": 0.8451532207629768,
+        "recall": 0.8449461236530913,
+        "f1-score": 0.844965117151359,
+        "support": 400.0
+      },
+      "weighted avg": {
+        "precision": 0.8451225766103815,
+        "recall": 0.845,
+        "f1-score": 0.8449767447675727,
+        "support": 400.0
+      }
+    }
+  },
+  "baseline_macro_f1_change": null,
+  "errors": [],
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1"
+  },
+  "loading": {
+    "raw_rows": 50000,
+    "valid_rows": 2000,
+    "missing_or_invalid_rows": 0,
+    "invalid_label_or_empty_rows": 0,
+    "duplicate_text_rows_removed": 418,
+    "label_mapping": {
+      "negative": 0,
+      "positive": 1
+    }
+  },
+  "split_sizes": {
+    "train": 1400,
+    "validation": 200,
+    "test": 400
+  }
+}

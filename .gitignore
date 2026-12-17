@@ -1,0 +1,16 @@
+.env
+.env.*
+*.env
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+*.zip
+*.log
+chrome_pdf_profile/
+edge_pdf_profile/
+IMDB Dataset.csv

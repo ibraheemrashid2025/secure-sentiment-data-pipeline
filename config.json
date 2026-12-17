@@ -1,0 +1,14 @@
+{
+  "seed": 2026,
+  "dataset_path": "data/raw/IMDB Dataset.csv",
+  "sample_size": 2000,
+  "test_size": 0.2,
+  "validation_size": 0.1,
+  "attack_rate": 0.04,
+  "duplicate_copies": 2,
+  "near_duplicate_threshold": 0.88,
+  "near_duplicate_max_records": 5000,
+  "outlier_z_threshold": 4.0,
+  "label_alignment_min_tokens": 3,
+  "ablation_components": ["near_duplicate", "outlier", "label_alignment"]
+}
